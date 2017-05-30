@@ -11,27 +11,35 @@ You are expected to review and, importantly, systematize material from at least 
 
 Reading list:
 * Computing on Encrypted Data: 5 Papers
+
         * [Big Data Analytics over Encrypted Datasets with Seabed](papers/osdi16-papadimitriou.pdf)
         * [ML Confidential: Machine Learning on Encrypted Data](papers/323.pdf)
         * [Machine Learning Classification over Encrypted Data](papers/ml_over_encrypted_data.pdf)
         * [Cryptdb: protecting confidentiality with encrypted query processing](papers/raluca-cryptdb.pdf)
         * [Building Web Applications on Top of Encrypted Data Using Mylar](papers/popa-mylar-2016-08-29.pdf)
+
 * Multiparty Computation: 6 Papers
+
         * [Secure Multiparty Computation for Privacy-preserving Data Mining](papers/SecureMultipartyComputation.pdf)
         * [Efficient secure two-party computation using symmetric cut-and-choose](papers/081.pdf)
         * [Path ORAM: an extremely simple oblivious RAM protocol](papers/pathoram.pdf)
         * [Privacy-preserving ridge regression on hundreds of millions of records](papers/NWIJBT13.pdf)
         * [GraphSC: Parallel secure computation made easy](papers/43470.pdf)
         * [Privacy-Preserving Matrix Factorization](papers/PrivacyPreservingMatrixFactorization.pdf)
+
 * Hardware: 4 Papers
+
         * [Bootstrapping Trust in Commodity Computers](papers/PaMcPe2010.pdf)
         * [Ryoan: A Distributed Sandbox for Untrusted Computation on Secret Data](papers/osdi16-hunt.pdf)
         * [SGX-Enabled Oblivious Machine Learning](papers/sec16_paper_ohrimenko.pdf)
         * [VC3: Trustworthy data analytics in the cloud using SGX](papers/6949a038.pdf)
 * Cryptography: 2 papers
+
         * [Computing arbitrary functions of encrypted data](papers/easy-fhe.pdf)
         * [Bounded ciphertext policy attribute based encryption](papers/bcpabe.pdf)
+        *
 * Differential Privacy: 6 papers
+*
         * [Differential Privacy: A Survey of Results](papers/dwork_tamc.pdf)
         * [Signal Processing and Machine Learning with Differential Privacy](papers/SarwateC13spmag.pdf)
         * [RAPPOR: Randomized Aggregatable Privacy-Preserving Ordinal Response](papers/p1054-erlingsson.pdf)
