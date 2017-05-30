@@ -1,4 +1,4 @@
-Includes security papers. The list starts with some classic security papers and continues with an open-ended list of solid security papers.
+Includes security and privacy papers. The list starts with some classic security/privacy papers and continues with an open-ended list of solid security/privacy papers.
 
 # Classic Security Papers
 
