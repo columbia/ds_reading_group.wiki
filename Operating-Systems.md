@@ -1,6 +1,7 @@
 Includes operating systems (OS) papers.  The list starts with some basic OS papers and continues with an open-ended list of solid OS papers.
 
-# Classic OS Papers (required reading for all systems students):
+# Classic OS Papers
+Required reading for all systems students:
 
 * HYDRA: The Kernel of a Multiprocessor Operating System.
 W. Wulf, E. Cohen, W. Corwin, A. Jones, R. Levin, C. Pierson, and F. Pollack.
