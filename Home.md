@@ -1,1 +1,1 @@
-Welcome to the reading_group wiki!
+Welcome to the Distributed Systems Reading Group wiki!
