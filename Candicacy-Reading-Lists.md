@@ -11,7 +11,6 @@ You are expected to review and, importantly, systematize material from at least 
 
 Reading list:
 * Computing on Encrypted Data: 5 Papers
-
         * [Big Data Analytics over Encrypted Datasets with Seabed](papers/osdi16-papadimitriou.pdf)
         * [ML Confidential: Machine Learning on Encrypted Data](papers/323.pdf)
         * [Machine Learning Classification over Encrypted Data](papers/ml_over_encrypted_data.pdf)
