@@ -10,6 +10,7 @@ Recent advances in mobile, cloud, and machine learning technology have enabled t
 You are expected to review and, importantly, systematize material from at least 20 papers.  Ideally your systematization will offer some intellectual contribution to the audience (beyond mere description of individual papers), such as offering a new way to look at the problem, a new way to think about the spectrum of solutions, identifying gaps in existing solutions, etc.  You are not expected to present all the papers you've used to create your systematization, but you[Seabed](papers/osdi16-papadimitriou.pdf) are required to send a list to the committee one week before your presentation and expected to know most material from those papers.
 
 Reading list:
+
 * Computing on Encrypted Data: 5 Papers
         * [Big Data Analytics over Encrypted Datasets with Seabed](papers/osdi16-papadimitriou.pdf)
         * [ML Confidential: Machine Learning on Encrypted Data](papers/323.pdf)
